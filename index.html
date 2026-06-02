@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Reset & Base Styles */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  /* Header styles */
+  header {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+  }
+  /* Name Title centered */
+  h1 {
+    font-size: 2.5em;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+  /* Profile Image */
+  .profile-image-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+  }
+
+  /* Contact & social links */
+  .contact-info {
+    margin-top: 15px;
+    color: #fff;
+  }
+  .contact-info p {
+    margin: 5px 0;
+  }
+  .social-links {
+    margin-top: 10px;
+  }
+  .social-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 8px;
+    transition: color 0.3s;
+  }
+  .social-links a:hover {
+    color: #ddd;
+  }
+
+  /* Main content styles */
+  main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+
+  /* Section titles centered */
+  .section-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #222;
+  }
+
+  /* Project styles */
+  .project {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  .project h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    color: #333;
+  }
+  .project p {
+    text-align: center;
+    font-size: 1em;
+    color: #555;
+  }
+
+  /* Contact form styles */
+  #contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  #contact-form input,
+  #contact-form textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+  }
+  #contact-form button {
+    padding: 10px;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #contact-form button:hover {
+    background-color: #555;
+  }
+  #form-response {
+    text-align: center;
+    margin-top: 10px;
+    color: green;
+  }
+
+  /* Footer styles */
+  footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Your Name centered -->
+  <h1>[My portfolio]</h1>
+
+  <!-- Profile Image -->
+  <div class="profile-image-container">
+    <img src="https://as2.ftcdn.net/jpg/06/93/63/43/1000_F_693634339_zDbJT57kRm6eO3X9YrWVAMF1iKXEWPxW.webp" alt="My Profile Image" class="profile-image" />
+  </div>
+
+  <!-- Contact Info -->
+  <div class="contact-info">
+    <p>Email: <a href="mailto:youremail@example.com" style="color:#fff;">iradukundaceline123@gmail.com</a></p>
+    <p>Phone: +250788563456</p>
+    <!-- Social Platforms -->
+    <div class="social-links">
+      <a href="https://facebook.com" target="_blank">facebook:nikcel</a>
+      <a href="https://twitter.com" target="_blank">twitter:nikcel</a>
+      <a href="https://linkedin.com" target="_blank">linkedin:nikcel</a>
+      <a href="https://github.com" target="_blank">github:iraceline</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="project">
+      <h3>Innovative management tool</h3>
+      <p>Our project is a cutting-edge platform designed to transform the way teams plan, execute, 
+        and collaborate on their projects. It combines real-time collaboration, advanced tracking, 
+        and seamless integrations to provide a comprehensive solution for project management. 
+        Whether you're a small startup or a large enterprise, our platform adapts to your needs, 
+        helping you deliver results faster and more efficiently.
+      </p>
+    </div>
+    <!-- Add more projects as needed -->
+  </section>
+
+  <!-- Contact Form Section -->
+  <section id="contact" style="margin-top:50px;">
+    <h2 class="section-title">Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <div id="form-response"></div>
+  </section>
+</main>
+
+<!-- Optional: You can add your own script for form handling -->
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    document.getElementById('form-response').innerHTML = `Thank you, ${name}! Your message has been sent.`;
+    this.reset();
+  });
+</script>
+
+<footer>
+  <p>&copy; 2026 nikcel</p>
+</footer>
+
+</body>
+</html>
